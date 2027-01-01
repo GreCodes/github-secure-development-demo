@@ -2,27 +2,21 @@
 
 ## Overview
 
-This project demonstrates how GitHub can help development
-teams identify and address security vulnerabilities earlier
-in the software development lifecycle.
+This project demonstrates how GitHub can help development teams identify and address security vulnerabilities earlier in the software development lifecycle.
 
 ## Customer Scenario
 
-A fictional software company uses GitHub for source control,
-Jenkins for CI/CD automation, and PostgreSQL as its database.
+Acme Payments is a fictional financial technology company that uses GitHub for source control and collaboration, Python for its application, and PostgreSQL as its database.
 
-After a production incident involving a SQL injection
-vulnerability, the team wants to improve its application
-security practices.
+After a production incident involving an SQL injection vulnerability, the team wants to improve its application security practices.
 
 ## Project Goals
 
-- Demonstrate a SQL injection vulnerability.
-- Show how parameterised queries help prevent SQL injection.
+- Demonstrate an SQL injection vulnerability.
+- Show how parameterized queries help prevent SQL injection.
 - Introduce automated security scanning with GitHub CodeQL.
-- Demonstrate automated testing.
-- Explore how GitHub security tools can complement an
-  existing Jenkins pipeline.
+- Demonstrate automated testing with pytest.
+- Explore how GitHub Actions can automate development and security workflows.
 
 ## Technologies
 
@@ -31,4 +25,4 @@ security practices.
 - Git and GitHub
 - GitHub Actions
 - GitHub CodeQL
-- Jenkins
+- pytest
